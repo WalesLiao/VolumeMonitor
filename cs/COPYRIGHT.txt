@@ -1,0 +1,63 @@
+书声琅琅 · 早晚读书声监测
+============================================================
+
+MIT License
+
+Copyright (c) 2026 WalesLiao（廖思親）
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------
+中文参考译文（非正式，以英文原文为准）
+------------------------------------------------------------
+特此免费授予任何获得本软件及相关文档文件（以下称"软件"）副本的人
+不受限制地处理本软件的权利，包括但不限于使用、复制、修改、合并、
+发布、分发、再许可和/或销售本软件副本的权利，并允许获得本软件的
+人在符合以下条件的情况下这样做：
+
+上述版权声明和本许可声明应包含在本软件的所有副本或主要部分中。
+
+本软件按"原样"提供，不附带任何明示或暗示的担保，包括但不限于
+对适销性、特定用途适用性和非侵权性的担保。在任何情况下，作者或
+版权持有人均不对任何索赔、损害或其他责任承担责任，无论是在合同
+诉讼、侵权或其他方面，还是因本软件或本软件的使用或其他交易而
+引起的或与之相关的。
+
+------------------------------------------------------------
+项目信息
+------------------------------------------------------------
+软件名称：书声琅琅 · 早晚读书声监测
+著作权人：WalesLiao（廖思親）
+开源协议：MIT License
+开发语言：C# 5（.NET Framework 4.x）
+界面框架：Windows Forms + GDI+
+音频采集：Windows winmm waveIn
+发布形态：单文件可执行程序（无需安装运行时）
+
+------------------------------------------------------------
+免责说明
+------------------------------------------------------------
+本软件输出的是以本地安静环境为基准的「相对声级」，用于课堂朗读
+对比与教学激励，不属于计量器具，不可用于法定计量、职业卫生评估
+或其他需要量值溯源的场合。
+
+------------------------------------------------------------
+联系
+------------------------------------------------------------
+著作权人：WalesLiao（廖思親）
